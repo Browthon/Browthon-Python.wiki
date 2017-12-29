@@ -6,6 +6,4 @@
 - H --> Ouverture du menu de l'historique
 - F --> Ouverture du menu des favoris
 - N --> Création d'un nouvel onglet
-
-# Raccourcis prévus
-- Q --> Fermer l'onglet actuel
+- Q --> Fermeture de l'onglet actuel
