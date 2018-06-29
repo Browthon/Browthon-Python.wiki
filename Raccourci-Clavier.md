@@ -1,0 +1,11 @@
+# Raccourcis clavier actuels (V 2.4.0)
+- R : Rafraichit la page
+- F5 : Rafraichit la page
+- N : Ouvre un nouvel onglet
+- T : Rafraichit le thème (utile pour le développement de thème)
+- H : Affiche l'historique
+- S : Affiche les sessions
+- U : Affiche les raccourcis URL
+- D : Affiche les téléchargements
+- F : Affiche les favoris
+- L : Charge la dernière session
