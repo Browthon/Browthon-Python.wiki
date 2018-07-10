@@ -85,4 +85,4 @@ Il y a aussi 5 fonctions. Elles correspondent aux différents évènements que B
 
 Vous avez deux choix : 
 - Sur le discord : https://discord.gg/kxdK7BZ
-- Sur le site : http://pastagames.fr.nf/browthon (NE FONCTIONNE PAS POUR L'INSTANT)
+- Sur le site : http://pastagames.fr.nf/browthon
